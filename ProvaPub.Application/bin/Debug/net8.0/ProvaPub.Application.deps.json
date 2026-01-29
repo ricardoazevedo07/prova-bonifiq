@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ProvaPub.Application/1.0.0": {
+        "dependencies": {
+          "ProvaPub.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ProvaPub.Application.dll": {}
+        }
+      },
+      "ProvaPub.Domain/1.0.0": {
+        "runtime": {
+          "ProvaPub.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProvaPub.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ProvaPub.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
